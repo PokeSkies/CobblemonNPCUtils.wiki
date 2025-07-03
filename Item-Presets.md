@@ -10,7 +10,8 @@ This page guide through creating an Item Preset and then using the related Molan
 >       "<gray><!i>It can be used to demonstrate item functionality."
 >     ]
 >   }
-> }```
+> }
+>```
 
 # Item Options
 Listed below are the available options for configuring a Item Preset.
@@ -23,7 +24,8 @@ Listed below are the available options for configuring a Item Preset.
 >     "<gray><!i>This is an example item!",
 >     "<gray><!i>It can be used to demonstrate item functionality."
 >   ]
-> }```
+> }
+>```
 
 ## Item (required)
 An item identifier (combination of `modid:itemid`). This can be any item, vanilla or modded. Unknown item stacks will default to `minecraft:air`.
