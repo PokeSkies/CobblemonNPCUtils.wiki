@@ -17,3 +17,21 @@ This Molang Function will compare the player's balance from the specified Econom
 - `q.player.has_economy("IMPACTOR", 100.0)`
 - `q.player.has_economy("IMPACTOR", 100.0, "impactor:coins")` 
 - `q.player.has_economy("COBBLEDOLLARS", 100.0)`
+
+# Withdraw from Player Balance
+`q.player.withdraw_economy("<PROVIDER>", <AMOUNT>[, "<CURRENCY:ID>"])` <br><br>
+This Molang Function will withdraw the specified amount (Double) from the player's balance using the specified Economy Provider. Optionally, a currency can be provided to specify which currency you want to check. If one is not provided or if the Economy Provider does not have multiple currencies, the default primary one for the provider will be used.
+
+### Example Uses
+- `q.player.withdraw_economy("IMPACTOR", 100.0)`
+- `q.player.withdraw_economy("IMPACTOR", 100.0, "impactor:coins")` 
+- `q.player.withdraw_economy("COBBLEDOLLARS", 100.0)`
+
+# Deposit to Player Balance
+`q.player.deposit_economy("<PROVIDER>", <AMOUNT>[, "<CURRENCY:ID>"])` <br><br>
+This Molang Function will deposit the specified amount (Double) to the player's balance using the specified Economy Provider. Optionally, a currency can be provided to specify which currency you want to check. If one is not provided or if the Economy Provider does not have multiple currencies, the default primary one for the provider will be used.
+
+### Example Uses
+- `q.player.deposit_economy("IMPACTOR", 100.0)`
+- `q.player.deposit_economy("IMPACTOR", 100.0, "impactor:coins")` 
+- `q.player.deposit_economy("COBBLEDOLLARS", 100.0)`
