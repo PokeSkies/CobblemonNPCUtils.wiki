@@ -32,17 +32,17 @@ An item identifier (combination of `modid:itemid`). This can be any item, vanill
 > ```json
 > "item": "minecraft:stone"
 > ```
-### Amount
+## Amount
 The amount of this that is needed or given, if not overridden by the functions. Defaults to 1.
 > ```json
 > "amount": 10
 > ```
-### Name
+## Name
 The name to override the item with. Defaults to the item's normal name if not provided. Uses [MiniMessage formatting](https://docs.advntr.dev/minimessage/format.html)!
 > ```json
 > "name": "<red>Example Stone"
 > ```
-### Lore
+## Lore
 A list of lore to override the item with. Defaults to an empty list if not provided. Uses [MiniMessage formatting](https://docs.advntr.dev/minimessage/format.html)!
 > ```json
 > "lore": [
@@ -50,12 +50,12 @@ A list of lore to override the item with. Defaults to an empty list if not provi
 >   "<gray>Example Line 2"
 > ]
 > ```
-### Custom Model Data
+## Custom Model Data
 This is a shortcut to adding Custom Model Data NBT to the item. 
 > ```json
 > "custom_model_data": 10
 > ```
-### NBT
+## NBT
 An NBT Compound that is set onto the item. This follows the same formatting as applying NBT to an item via `/give`. No additional NBT is applied if not provided.
 > ```json
 > "nbt": {
