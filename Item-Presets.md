@@ -1,4 +1,4 @@
-This page guide through creating an Item Preset and then using the related Molang functions! The `items.json` file contains all Item Presets created and  is where you can add, edit, or remove existing presets. You can also add them using the related commands, see [Commands and Permissions]() for more info! The `items.json` file is a "map" of Item Preset IDs (strings) with a value of options for that item. See the [Item Options](#Item-Options) section below for all of the available options.
+This page guide through creating an Item Preset and then using the related Molang functions! The `items.json` file contains all Item Presets created and is where you can add, edit, or remove existing presets. You can also add them using the related commands, see [Commands and Permissions]() for more info! The `items.json` file is a "map" of Preset ID (strings) to a value of options for that item. See the [Item Options](#Item-Options) section below for all of the available options.
 > ```json
 > {
 >   "example_item": {
