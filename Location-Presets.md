@@ -60,8 +60,8 @@ The pitch (player view angle, up and down) to set the player to when teleporting
 Below are the available Molang functions to use with Location Presets!
 
 ## Teleport to Location Preset
-`q.player.teleport_utils_location("<LOCATION_DEF_ID>")` <br><br>
+`q.player.teleport_utils_location('<LOCATION_DEF_ID>')` <br><br>
 This Molang Function will return teleport the player to the Location Preset ID provided.
 
 ### Example Uses
-- `q.player.teleport_utils_location("example_location")`
+- `q.player.teleport_utils_location('example_location')`
