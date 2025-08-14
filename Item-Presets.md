@@ -73,32 +73,32 @@ An NBT Compound that is set onto the item. This follows the same formatting as a
 Below are the available Molang functions to use with Item Presets!
 
 ## Check Item Preset
-`q.player.check_utils_item("<ITEM_DEF_ID>")` <br><br>
+`q.player.check_utils_item('<ITEM_DEF_ID>')` <br><br>
 This Molang Function will return the number of instances (Double) of the specified Item Preset ID found within the player's inventory.
 
 ### Example Uses
-- `q.player.check_utils_item("example_preset")`
+- `q.player.check_utils_item('example_preset')`
 
 ## Has Item Preset
-`q.player.has_utils_item("<ITEM_DEF_ID>"[, <AMOUNT>])` <br><br>
+`q.player.has_utils_item('<ITEM_DEF_ID>'[, <AMOUNT>])` <br><br>
 This Molang Function will return either 1.0 (true) or 0.0 (false) if the player's inventory contains the specified Item Preset. The amount needed will be the amount provided in the function, if specified, or the amount defined in the Item Preset if not.
 
 ### Example Uses
-- `q.player.has_utils_item("example_preset")`
-- `q.player.has_utils_item("example_preset", 5.0)`
+- `q.player.has_utils_item('example_preset')`
+- `q.player.has_utils_item('example_preset', 5.0)`
 
 ## Give Item Preset
-`q.player.give_utils_item("<ITEM_DEF_ID>"[, <AMOUNT>])` <br><br>
+`q.player.give_utils_item('<ITEM_DEF_ID>'[, <AMOUNT>])` <br><br>
 This Molang Function will give the player's the specified Item Preset. The amount given will be the amount provided in the function, if specified, or the amount defined in the Item Preset if not. The function will return 1.0 (true) if successful, 0.0 (false) if not.
 
 ### Example Uses
-- `q.player.give_utils_item("example_preset")`
-- `q.player.give_utils_item("example_preset", 5.0)`
+- `q.player.give_utils_item('example_preset')`
+- `q.player.give_utils_item('example_preset', 5.0)`
 
 ## Take Item Preset
-`q.player.take_utils_item("<ITEM_DEF_ID>"[, <AMOUNT>])` <br><br>
+`q.player.take_utils_item('<ITEM_DEF_ID>'[, <AMOUNT>])` <br><br>
 This Molang Function will take the specified Item Preset from the player's inventory. The amount taken will be the amount provided in the function, if specified, or the amount defined in the Item Preset if not.  The function will return 1.0 (true) if successful, 0.0 (false) if not. The items will not be removed if the specified amount is not found.
 
 ### Example Uses
-- `q.player.take_utils_item("example_preset")`
-- `q.player.take_utils_item("example_preset", 5.0)`
+- `q.player.take_utils_item('example_preset')`
+- `q.player.take_utils_item('example_preset', 5.0)`
